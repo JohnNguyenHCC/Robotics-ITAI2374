@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="502" viewBox="0 0 960 502" role="img" aria-labelledby="title desc">
+<title id="title">Search success in the standalone simulator</title>
+<desc id="desc">Reported counts; 480 searches per condition. Source: writeup p. 12.. Simulation only. Recoveries were disabled on the physical dogs after circular searches.</desc>
+<rect width="960" height="502" fill="#f5f7fb"/>
+<g font-family="Arial, sans-serif" fill="#172b44">
+<text x="30" y="37" font-size="23" font-weight="bold">Search success in the standalone simulator</text>
+<text x="30" y="64" font-size="14">Reported counts; 480 searches per condition. Source: writeup p. 12.</text>
+<text x="280.0" y="92" text-anchor="middle" font-size="12">0%</text>
+<text x="417.0" y="92" text-anchor="middle" font-size="12">25%</text>
+<text x="554.0" y="92" text-anchor="middle" font-size="12">50%</text>
+<text x="691.0" y="92" text-anchor="middle" font-size="12">75%</text>
+<text x="828.0" y="92" text-anchor="middle" font-size="12">100%</text>
+<text x="30" y="131" font-size="15">Baseline code</text>
+<rect x="280" y="110" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<rect x="280" y="110" width="336.79" height="30" rx="4" fill="#216b91"/>
+<text x="844" y="131" font-size="15">61.5%</text>
+<text x="30" y="197" font-size="15">Rules per surprise</text>
+<rect x="280" y="176" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<rect x="280" y="176" width="407.57" height="30" rx="4" fill="#216b91"/>
+<text x="844" y="197" font-size="15">74.4%</text>
+<text x="30" y="263" font-size="15">General code recoveries</text>
+<rect x="280" y="242" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<rect x="280" y="242" width="403.01" height="30" rx="4" fill="#216b91"/>
+<text x="844" y="263" font-size="15">73.5%</text>
+<text x="30" y="329" font-size="15">LLM recovery: llama 3B</text>
+<rect x="280" y="308" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<rect x="280" y="308" width="383.60" height="30" rx="4" fill="#216b91"/>
+<text x="844" y="329" font-size="15">70.0%</text>
+<text x="30" y="395" font-size="15">LLM recovery: phi4-mini</text>
+<rect x="280" y="374" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<rect x="280" y="374" width="340.22" height="30" rx="4" fill="#216b91"/>
+<text x="844" y="395" font-size="15">62.1%</text>
+<text x="30" y="477" font-size="13">Simulation only. Recoveries were disabled on the physical dogs after circular searches.</text>
+</g></svg>

@@ -1,0 +1,177 @@
+{
+  "provenance": "Aggregate data transcribed from PiDog Find-and-Dance Plan, pp. 9-13.",
+  "execution_scope": "Arithmetic and chart generation only; no original experiments rerun.",
+  "standalone_recovery_comparison": {
+    "trials_per_condition": 480,
+    "success_rate_increase_percentage_points": 12.0833,
+    "false_claim_count_reduction_pct": 53.4483,
+    "hardware_outcome": "Recovery disabled after poor physical-robot behavior."
+  },
+  "early_search_observations": [
+    {
+      "experiment": "early_four_starts",
+      "model": "llama3.2:3b",
+      "condition": "free_actions",
+      "attempts": 4,
+      "successes": 0,
+      "source_page": "9",
+      "success_rate_pct": 0.0
+    },
+    {
+      "experiment": "early_four_starts",
+      "model": "llama3.2:3b",
+      "condition": "blackboard_options",
+      "attempts": 4,
+      "successes": 4,
+      "source_page": "9",
+      "success_rate_pct": 100.0
+    },
+    {
+      "experiment": "early_four_starts",
+      "model": "qwen2.5:3b",
+      "condition": "free_actions",
+      "attempts": 4,
+      "successes": 0,
+      "source_page": "9",
+      "success_rate_pct": 0.0
+    },
+    {
+      "experiment": "early_four_starts",
+      "model": "qwen2.5:3b",
+      "condition": "blackboard_options",
+      "attempts": 4,
+      "successes": 2,
+      "source_page": "9",
+      "success_rate_pct": 50.0
+    },
+    {
+      "experiment": "early_four_starts",
+      "model": "qwen3:4b",
+      "condition": "free_actions",
+      "attempts": 4,
+      "successes": 1,
+      "source_page": "9",
+      "success_rate_pct": 25.0
+    },
+    {
+      "experiment": "early_four_starts",
+      "model": "qwen3:4b",
+      "condition": "blackboard_options",
+      "attempts": 4,
+      "successes": 3,
+      "source_page": "9",
+      "success_rate_pct": 75.0
+    },
+    {
+      "experiment": "early_four_starts",
+      "model": "phi4-mini",
+      "condition": "free_actions",
+      "attempts": 4,
+      "successes": 0,
+      "source_page": "9",
+      "success_rate_pct": 0.0
+    }
+  ],
+  "recovery_observations": [
+    {
+      "experiment": "standalone_recovery",
+      "condition": "baseline",
+      "attempts": 480,
+      "successes": 295,
+      "false_found": 58,
+      "source_page": "12",
+      "success_rate_pct": 61.4583
+    },
+    {
+      "experiment": "standalone_recovery",
+      "condition": "surprise_specific_rules",
+      "attempts": 480,
+      "successes": 357,
+      "false_found": 59,
+      "source_page": "12",
+      "success_rate_pct": 74.375
+    },
+    {
+      "experiment": "standalone_recovery",
+      "condition": "general_code_recovery",
+      "attempts": 480,
+      "successes": 353,
+      "false_found": 27,
+      "source_page": "12",
+      "success_rate_pct": 73.5417
+    },
+    {
+      "experiment": "standalone_recovery",
+      "condition": "llama3.2_3b_recovery",
+      "attempts": 480,
+      "successes": 336,
+      "false_found": 19,
+      "source_page": "12",
+      "success_rate_pct": 70.0
+    },
+    {
+      "experiment": "standalone_recovery",
+      "condition": "phi4_mini_recovery",
+      "attempts": 480,
+      "successes": 298,
+      "false_found": 20,
+      "source_page": "12",
+      "success_rate_pct": 62.0833
+    },
+    {
+      "experiment": "integrated_search_loop",
+      "condition": "baseline",
+      "attempts": 480,
+      "successes": 294,
+      "false_found": 58,
+      "source_page": "12-13",
+      "success_rate_pct": 61.25
+    },
+    {
+      "experiment": "integrated_search_loop",
+      "condition": "general_code_recovery",
+      "attempts": 480,
+      "successes": 362,
+      "false_found": 35,
+      "source_page": "12-13",
+      "success_rate_pct": 75.4167
+    }
+  ],
+  "decision_accuracy_reported": [
+    {
+      "model": "llama3.2:1b",
+      "letter_accuracy_pct": 38.0,
+      "words_accuracy_pct": 54.0,
+      "source_page": "10",
+      "note": "1B model used on dogs; evaluation table labelled on a Mac"
+    },
+    {
+      "model": "llama3.2:3b",
+      "letter_accuracy_pct": 54.0,
+      "words_accuracy_pct": 58.0,
+      "source_page": "10",
+      "note": ""
+    },
+    {
+      "model": "qwen2.5:3b",
+      "letter_accuracy_pct": 50.0,
+      "words_accuracy_pct": null,
+      "source_page": "10",
+      "note": "Words result not reported"
+    },
+    {
+      "model": "phi4-mini",
+      "letter_accuracy_pct": 71.0,
+      "words_accuracy_pct": 67.0,
+      "source_page": "10",
+      "note": ""
+    },
+    {
+      "model": "qwen3:4b",
+      "letter_accuracy_pct": null,
+      "words_accuracy_pct": 75.0,
+      "source_page": "10",
+      "note": "Strict JSON letter output unreadable"
+    }
+  ]
+}

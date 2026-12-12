@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="502" viewBox="0 0 960 502" role="img" aria-labelledby="title desc">
+<title id="title">Reported decision accuracy: letter answers</title>
+<desc id="desc">Project-specific decision evaluation, labelled on a Mac. Source: writeup p. 10.. qwen3 letter/strict-JSON result was unreadable; its missing value is not a zero score.</desc>
+<rect width="960" height="502" fill="#f5f7fb"/>
+<g font-family="Arial, sans-serif" fill="#172b44">
+<text x="30" y="37" font-size="23" font-weight="bold">Reported decision accuracy: letter answers</text>
+<text x="30" y="64" font-size="14">Project-specific decision evaluation, labelled on a Mac. Source: writeup p. 10.</text>
+<text x="280.0" y="92" text-anchor="middle" font-size="12">0%</text>
+<text x="417.0" y="92" text-anchor="middle" font-size="12">25%</text>
+<text x="554.0" y="92" text-anchor="middle" font-size="12">50%</text>
+<text x="691.0" y="92" text-anchor="middle" font-size="12">75%</text>
+<text x="828.0" y="92" text-anchor="middle" font-size="12">100%</text>
+<text x="30" y="131" font-size="15">llama3.2:1b</text>
+<rect x="280" y="110" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<rect x="280" y="110" width="208.24" height="30" rx="4" fill="#216b91"/>
+<text x="844" y="131" font-size="15">38.0%</text>
+<text x="30" y="197" font-size="15">llama3.2:3b</text>
+<rect x="280" y="176" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<rect x="280" y="176" width="295.92" height="30" rx="4" fill="#216b91"/>
+<text x="844" y="197" font-size="15">54.0%</text>
+<text x="30" y="263" font-size="15">qwen2.5:3b</text>
+<rect x="280" y="242" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<rect x="280" y="242" width="274.00" height="30" rx="4" fill="#216b91"/>
+<text x="844" y="263" font-size="15">50.0%</text>
+<text x="30" y="329" font-size="15">phi4-mini</text>
+<rect x="280" y="308" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<rect x="280" y="308" width="389.08" height="30" rx="4" fill="#216b91"/>
+<text x="844" y="329" font-size="15">71.0%</text>
+<text x="30" y="395" font-size="15">qwen3:4b</text>
+<rect x="280" y="374" width="548" height="30" rx="4" fill="#e0e7f0"/>
+<text x="292" y="395" font-size="14">Not available</text>
+<text x="30" y="477" font-size="13">qwen3 letter/strict-JSON result was unreadable; its missing value is not a zero score.</text>
+</g></svg>

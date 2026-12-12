@@ -1,0 +1,8 @@
+experiment,condition,attempts,successes,false_found,source_page
+standalone_recovery,baseline,480,295,58,12
+standalone_recovery,surprise_specific_rules,480,357,59,12
+standalone_recovery,general_code_recovery,480,353,27,12
+standalone_recovery,llama3.2_3b_recovery,480,336,19,12
+standalone_recovery,phi4_mini_recovery,480,298,20,12
+integrated_search_loop,baseline,480,294,58,12-13
+integrated_search_loop,general_code_recovery,480,362,35,12-13

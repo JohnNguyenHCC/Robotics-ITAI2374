@@ -1,0 +1,8 @@
+experiment,model,condition,attempts,successes,source_page
+early_four_starts,llama3.2:3b,free_actions,4,0,9
+early_four_starts,llama3.2:3b,blackboard_options,4,4,9
+early_four_starts,qwen2.5:3b,free_actions,4,0,9
+early_four_starts,qwen2.5:3b,blackboard_options,4,2,9
+early_four_starts,qwen3:4b,free_actions,4,1,9
+early_four_starts,qwen3:4b,blackboard_options,4,3,9
+early_four_starts,phi4-mini,free_actions,4,0,9

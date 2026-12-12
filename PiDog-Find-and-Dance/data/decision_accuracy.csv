@@ -1,0 +1,6 @@
+model,letter_accuracy_pct,words_accuracy_pct,source_page,note
+llama3.2:1b,38,54,10,1B model used on dogs; evaluation table labelled on a Mac
+llama3.2:3b,54,58,10,
+qwen2.5:3b,50,,10,Words result not reported
+phi4-mini,71,67,10,
+qwen3:4b,,75,10,Strict JSON letter output unreadable
